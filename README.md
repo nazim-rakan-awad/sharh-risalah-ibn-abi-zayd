@@ -10,7 +10,7 @@
 ![Parts](https://img.shields.io/badge/Content-4_Volumes_%7C_47_Parts-8250df?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-orange?style=for-the-badge)
 
-**🌐 Languages / اللغات:**
+**🌐 Languages:**
 [العربية](#arabic) · [English](#english) · [Türkçe](#turkish) · [اردو](#urdu) · [Français](#french) · [Bahasa Indonesia](#indonesian)
 
 </div>
