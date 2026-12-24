@@ -31,6 +31,7 @@
 
 | الحزمة الكاملة | المحتوى | رابط التحميل المباشر |
 | :--- | :--- | :---: |
+| **الكتاب الكامل في ملف واحد (PDF)** | جميع الأجزاء الـ 47 مدمجة (**1,550 صفحة**، 15 MB) | [📕 تحميل الكتاب الكامل PDF](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_BOOK.pdf) |
 | **الحزمة الشاملة الكاملة (PDF + Word)** | جميع المجلدات الأربعة (94 ملفاً) | [⬇️ تحميل ZIP الشامل](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
 | **حزمة الطباعة والقراءة (PDF فقط)** | جميع الأجزاء الـ 47 جاهزة للطباعة A4 | [📥 تحميل PDF الكامل](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
 | **حزمة التحرير والبحث (Word فقط)** | جميع الأجزاء الـ 47 بصيغة DOCX | [📝 تحميل Word الكامل](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
@@ -149,6 +150,7 @@
 
 | Bundle | Contents | Direct Download (`v1.1`) |
 | :--- | :--- | :---: |
+| **Full Book (Single PDF)** | All 47 parts merged (**1,550 pages**, 15 MB) | [📕 Download PDF Book](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_BOOK.pdf) |
 | **Complete Package (PDF + Word)** | All 4 volumes (94 files) | [⬇️ Download ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
 | **Print & Reading (PDF Only)** | All 47 A4-ready PDF parts | [📥 Download PDF ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
 | **Editing & Search (Word Only)** | All 47 DOCX parts | [📝 Download DOCX ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
@@ -174,6 +176,7 @@
 
 | Paket | İçerik | Doğrudan İndirme (`v1.1`) |
 | :--- | :--- | :---: |
+| **Tek Dosya Tam Kitap (PDF)** | 47 bölüm birleştirilmiş (**1.550 sayfa**, 15 MB) | [📕 PDF Kitap İndir](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_BOOK.pdf) |
 | **Tam Paket (PDF + Word)** | 4 cildin tamamı (94 dosya) | [⬇️ ZIP İndir](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
 | **Okuma ve Baskı (Sadece PDF)** | A4 baskıya hazır 47 bölüm | [📥 PDF ZIP İndir](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
 | **Düzenleme ve Arama (Sadece Word)** | 47 adet DOCX dosyası | [📝 DOCX ZIP İndir](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
@@ -199,6 +202,7 @@
 
 | پیکج | مواد | براہِ راست ڈاؤن لوڈ (`v1.1`) |
 | :--- | :--- | :---: |
+| **مکمل کتاب ایک فائل میں (PDF)** | تمام 47 حصے یکجا (**1,550 صفحات**، 15 MB) | [📕 مکمل PDF کتاب](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_BOOK.pdf) |
 | **مکمل پیکج (PDF + Word)** | چاروں جلدیں (94 فائلیں) | [⬇️ مکمل ZIP ڈاؤن لوڈ](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
 | **مطالعہ و طباعت (صرف PDF)** | A4 طباعت کے لیے تیار 47 حصے | [📥 PDF ZIP ڈاؤن لوڈ](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
 | **تدوین و تلاش (صرف Word)** | 47 DOCX فائلیں | [📝 DOCX ZIP ڈاؤن لوڈ](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
@@ -223,6 +227,7 @@
 
 | Pack | Contenu | Téléchargement direct (`v1.1`) |
 | :--- | :--- | :---: |
+| **Livre complet (Un seul PDF)** | 47 parties fusionnées (**1 550 pages**, 15 Mo) | [📕 Télécharger le PDF](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_BOOK.pdf) |
 | **Pack complet (PDF + Word)** | Les 4 volumes (94 fichiers) | [⬇️ Télécharger ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
 | **Lecture & impression (PDF)** | 47 parties au format A4 | [📥 Télécharger PDF ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
 | **Édition & recherche (Word)** | 47 fichiers DOCX | [📝 Télécharger DOCX ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
@@ -247,6 +252,7 @@
 
 | Paket | Isi | Unduhan Langsung (`v1.1`) |
 | :--- | :--- | :---: |
+| **Buku Lengkap (Satu PDF)** | 47 bagian digabung (**1.550 halaman**, 15 MB) | [📕 Unduh Buku PDF](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_BOOK.pdf) |
 | **Paket Lengkap (PDF + Word)** | Semua 4 jilid (94 file) | [⬇️ Unduh ZIP Lengkap](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
 | **Baca & Cetak (PDF Saja)** | 47 bagian siap cetak A4 | [📥 Unduh PDF ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
 | **Edit & Pencarian (Word Saja)** | 47 file DOCX | [📝 Unduh DOCX ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
