@@ -1,15 +1,29 @@
-<div dir="rtl" align="right">
+<div align="center">
 
 # 📖 شرح رسالة ابن أبي زيد القيرواني في فقه الإمام مالك
+### Sharh Risalah Ibn Abi Zayd Al-Qayrawani — Maliki Fiqh Commentary
 
-![Publisher](https://img.shields.io/badge/إصدار-دار_العلم_الدعوية-0969da?style=for-the-badge)
-![Format](https://img.shields.io/badge/الصيغ_المتاحة-PDF_%7C_DOCX_%7C_ZIP_%7C_Audio-2ea44f?style=for-the-badge)
-![Typography](https://img.shields.io/badge/الخط_والطباعة-Amiri_A4-1f6feb?style=for-the-badge)
-![Parts](https://img.shields.io/badge/عدد_الأجزاء-47_جزءاً-8250df?style=for-the-badge)
-![License](https://img.shields.io/badge/الرخصة-CC_BY--NC--SA_4.0-orange?style=for-the-badge)
+![Publisher](https://img.shields.io/badge/Publisher-Dar_Al--Elm_(@invitation__edu)-0969da?style=for-the-badge)
+![Release](https://img.shields.io/badge/Release-v1.1_(Cleaned)-1a7f37?style=for-the-badge)
+![Formats](https://img.shields.io/badge/Formats-PDF_%7C_DOCX_%7C_ZIP_%7C_Audio-2ea44f?style=for-the-badge)
+![Typography](https://img.shields.io/badge/Typography-Amiri_A4-1f6feb?style=for-the-badge)
+![Parts](https://img.shields.io/badge/Content-4_Volumes_%7C_47_Parts-8250df?style=for-the-badge)
+![License](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-orange?style=for-the-badge)
+
+**🌐 Languages / اللغات:**
+[العربية](#arabic) · [English](#english) · [Türkçe](#turkish) · [اردو](#urdu) · [Français](#french) · [Bahasa Indonesia](#indonesian)
+
+</div>
+
+---
+
+<a id="arabic"></a>
+<div dir="rtl" align="right">
 
 > **«بسم الله الرحمن الرحيم»**  
 > نسخة رقمية منسقة ومقسمة ومفهرسة حسب تسلسل الدروس، من إعداد ونشر **مؤسسة وقناة دار العلم الدعوية**؛ مُعدّة للقراءة المريحة على الشاشات، والطباعة الورقية المباشرة، والبحث النصي، ومربوطة بالمادة الصوتية الأصلية لفضيلة الشيخ الشارح.
+>
+> **✨ تحديث الإصدار `v1.1`:** تمت تنقية جميع الأجزاء الـ 47 من حلقات التفريغ الآلي والتأتأة المتكررة (إزالة **279,494 كلمة** مكررة آلياً مع الحفاظ الكامل على النص العلمي الأصلي واسترجاع كل عبارة فريدة)، وإعادة تصدير جميع ملفات PDF.
 
 ---
 
@@ -113,13 +127,142 @@
 * **الحقوق العلمية:** المادة العلمية والشرح الصوتي والمفرّغ محفوظة لفضيلة الشيخ الشارح حفظه الله.
 * **رخصة الإعداد والتنسيق:** هذا العمل من إعداد ونشر **مؤسسة وقناة دار العلم الدعوية** ومتاح مجاناً لطلبة العلم بموجب رخصة المشاع الإبداعي **[CC BY-NC-SA 4.0](LICENSE)**؛ يُسمح بنشره وتداوله وطباعته وتوزيعه مجاناً بشرط الإشارة إلى المصدر (**قناة دار العلم الدعوية — @invitation_edu**) وعدم استخدامه لأغراض تجارية.
 
+</div>
+
+---
+
+## 🌍 International Editions & Documentation / دلائل اللغات العالمية
+
+*(Click any language below to expand / اضغط على اللغة لعرض الدليل)*
+
+<a id="english"></a>
+<details open>
+<summary><strong>🇬🇧 English — Complete Guide & Quick Downloads</strong></summary>
+
+<div dir="ltr" align="left">
+
+**Sharh Risalah Ibn Abi Zayd Al-Qayrawani** is a formatted, indexed, and transcribed Arabic digital edition of the complete commentary on Imam Malik's foundational jurisprudence primer by **Imam Abu Muhammad Abdullah ibn Abi Zayd Al-Qayrawani (d. 386 AH)**, explained by **Sheikh Dr. Arafat bin Hassan Al-Muhammadi** (may Allah preserve him).
+
+* **Prepared & Published by:** **Dar Al-Elm Islamic Channel & Foundation (`@invitation_edu`)**
+* **Release `v1.1` Highlights:** All 47 parts (4 volumes, 132 lessons) have been surgically cleaned of automated transcription loops and stutters (279,494 duplicated words removed while preserving every unique scholarly statement), and all 47 PDFs have been freshly regenerated.
+* **Print Specifications:** A4 size · 1.27 cm margins · Amiri 12pt Arabic font · Ready for screen reading, printing, and text search.
+
+| Bundle | Contents | Direct Download (`v1.1`) |
+| :--- | :--- | :---: |
+| **Complete Package (PDF + Word)** | All 4 volumes (94 files) | [⬇️ Download ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
+| **Print & Reading (PDF Only)** | All 47 A4-ready PDF parts | [📥 Download PDF ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
+| **Editing & Search (Word Only)** | All 47 DOCX parts | [📝 Download DOCX ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
+
+* **Original Audio:** [🎧 Archive.org](https://archive.org/details/arafatbinhassan-RIsalah_Ibn_Abi_Zayd_Alqayrawaniy) · [▶️ YouTube Playlist](https://youtube.com/playlist?list=PLD3E4RMe5ISrxBMIKqEGn9RHsl8lkpYna)
+* **Official Channels:** [Telegram](https://t.me/invitation_edu) · [YouTube](https://www.youtube.com/@invitation_edu) · [Linktree](https://linktr.ee/daral3elm1)
+* **License:** Free for non-commercial educational sharing under **[CC BY-NC-SA 4.0](LICENSE)** with attribution to **@invitation_edu**.
+
+</div>
+</details>
+
+<a id="turkish"></a>
+<details>
+<summary><strong>🇹🇷 Türkçe — Genel Tanıtım ve Hızlı İndirme</strong></summary>
+
+<div dir="ltr" align="left">
+
+**Şerhu Risâleti İbn Ebî Zeyd el-Kayrevânî**, İmam Mâlik'in fıkhına dair temel metin olan **İmam Ebû Muhammed Abdullah b. Ebî Zeyd el-Kayrevânî (ö. 386 h.)**'nin *er-Risâle* adlı eserinin, **Şeyh Dr. Arafat b. Hasan el-Muhammedî** (Allah kendisini korusun) tarafından yapılan Arapça şerhinin düzenlenmiş, dizinlenmiş ve metne dökülmüş dijital baskısıdır.
+
+* **Hazırlayan ve Yayınlayan:** **Dâru'l-İlm Davet Vakfı ve Kanalı (`@invitation_edu`)**
+* **`v1.1` Güncellemesi:** 4 cilt ve 47 bölümden oluşan tüm dosyalar (132 ders), otomatik ses çözümleme tekrarlarından (279.494 tekrarlanan kelime) titizlikle temizlenmiş, özgün tüm ilmî ifadeler korunmuş ve 47 PDF dosyası yeniden oluşturulmuştur.
+* **Baskı Özellikleri:** A4 boyutu · 1,27 cm kenar boşluğu · Amiri 12pt Arapça yazı tipi.
+
+| Paket | İçerik | Doğrudan İndirme (`v1.1`) |
+| :--- | :--- | :---: |
+| **Tam Paket (PDF + Word)** | 4 cildin tamamı (94 dosya) | [⬇️ ZIP İndir](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
+| **Okuma ve Baskı (Sadece PDF)** | A4 baskıya hazır 47 bölüm | [📥 PDF ZIP İndir](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
+| **Düzenleme ve Arama (Sadece Word)** | 47 adet DOCX dosyası | [📝 DOCX ZIP İndir](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
+
+* **Orijinal Ses Kayıtları:** [🎧 Archive.org](https://archive.org/details/arafatbinhassan-RIsalah_Ibn_Abi_Zayd_Alqayrawaniy) · [▶️ YouTube Oynatma Listesi](https://youtube.com/playlist?list=PLD3E4RMe5ISrxBMIKqEGn9RHsl8lkpYna)
+* **Resmî Kanallar:** [Telegram](https://t.me/invitation_edu) · [YouTube](https://www.youtube.com/@invitation_edu) · [Linktree](https://linktr.ee/daral3elm1)
+* **Lisans:** Ticari olmayan ilmî ve eğitici paylaşım için **[CC BY-NC-SA 4.0](LICENSE)** lisansıyla ücretsizdir (**@invitation_edu** kaynak gösterilerek).
+
+</div>
+</details>
+
+<a id="urdu"></a>
+<details>
+<summary><strong>🇵🇰 اردو — مختصر تعارف اور براہِ راست ڈاؤن لوڈ</strong></summary>
+
+<div dir="rtl" align="right">
+
+**شرح رسالہ ابن ابی زید القیروانی** امام مالک رحمہ اللہ کے فقہی متن (تألیف: **امام ابو محمد عبد اللہ بن ابی زید القیروانی مالکی، متوفی 386ھ**) کی فضیلۃ الشیخ **ڈاکٹر عرفات بن حسن المحمدی** حفظہ اللہ کی طرف سے مکمل عربی شرح کا مرتب، مفہرس اور مفرغ ڈیجیٹل نسخہ ہے۔
+
+* **تیار کنندہ و ناشر:** **مؤسسہ و چینل دار العلم الدعویہ (`@invitation_edu`)**
+* **اپ ڈیٹ (`v1.1`):** چاروں جلدوں کے تمام 47 حصوں (132 دروس) کو خودکار تفریغ کے دوران پیدا ہونے والے تکرار (279,494 دہرائے گئے الفاظ) سے صاف کر دیا گیا ہے، تمام منفرد علمی عبارات محفوظ رکھی گئی ہیں، اور تمام 47 PDF فائلیں دوبارہ تیار کی گئی ہیں۔
+* **طباعتی خصوصیات:** A4 سائز · Amiri فونٹ 12pt · اسکرین ریڈنگ، پرنٹنگ اور تلاش کے لیے موزوں۔
+
+| پیکج | مواد | براہِ راست ڈاؤن لوڈ (`v1.1`) |
+| :--- | :--- | :---: |
+| **مکمل پیکج (PDF + Word)** | چاروں جلدیں (94 فائلیں) | [⬇️ مکمل ZIP ڈاؤن لوڈ](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
+| **مطالعہ و طباعت (صرف PDF)** | A4 طباعت کے لیے تیار 47 حصے | [📥 PDF ZIP ڈاؤن لوڈ](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
+| **تدوین و تلاش (صرف Word)** | 47 DOCX فائلیں | [📝 DOCX ZIP ڈاؤن لوڈ](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
+
+* **اصل آڈیو دروس:** [🎧 Archive.org](https://archive.org/details/arafatbinhassan-RIsalah_Ibn_Abi_Zayd_Alqayrawaniy) · [▶️ YouTube پلے لسٹ](https://youtube.com/playlist?list=PLD3E4RMe5ISrxBMIKqEGn9RHsl8lkpYna)
+* **سرکاری چینلز:** [ٹیلی گرام](https://t.me/invitation_edu) · [یوٹیوب](https://www.youtube.com/@invitation_edu) · [Linktree](https://linktr.ee/daral3elm1)
+* **اجازت نامہ:** غیر تجارتی تعلیمی نشر و اشاعت کے لیے **[CC BY-NC-SA 4.0](LICENSE)** کے تحت مفت دستیاب ہے (بشرطِ حوالہ: **@invitation_edu**).
+
+</div>
+</details>
+
+<a id="french"></a>
+<details>
+<summary><strong>🇫🇷 Français — Présentation et téléchargement rapide</strong></summary>
+
+<div dir="ltr" align="left">
+
+**Sharh Risâla d'Ibn Abî Zayd Al-Qayrawânî** est une édition numérique arabe mise en forme, indexée et transcrite de l'explication complète du célèbre abrégé de jurisprudence malikite de l'**Imâm Abû Muhammad 'Abdullâh ibn Abî Zayd Al-Qayrawânî (m. 386 H)**, commenté par **Cheikh Dr. 'Arafât ibn Hassan Al-Muhammadî** (qu'Allâh le préserve).
+
+* **Préparé et publié par :** **Fondation et chaîne Dâr Al-'Elm (`@invitation_edu`)**
+* **Nouveautés de la version `v1.1` :** Les 47 parties (4 volumes, 132 cours) ont été nettoyées des boucles et répétitions automatiques de transcription (279 494 mots dupliqués supprimés tout en préservant l'intégralité du contenu scientifique), et tous les fichiers PDF ont été régénérés.
+
+| Pack | Contenu | Téléchargement direct (`v1.1`) |
+| :--- | :--- | :---: |
+| **Pack complet (PDF + Word)** | Les 4 volumes (94 fichiers) | [⬇️ Télécharger ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
+| **Lecture & impression (PDF)** | 47 parties au format A4 | [📥 Télécharger PDF ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
+| **Édition & recherche (Word)** | 47 fichiers DOCX | [📝 Télécharger DOCX ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
+
+* **Audio original :** [🎧 Archive.org](https://archive.org/details/arafatbinhassan-RIsalah_Ibn_Abi_Zayd_Alqayrawaniy) · [▶️ Playlist YouTube](https://youtube.com/playlist?list=PLD3E4RMe5ISrxBMIKqEGn9RHsl8lkpYna)
+* **Chaînes officielles :** [Telegram](https://t.me/invitation_edu) · [YouTube](https://www.youtube.com/@invitation_edu) · [Linktree](https://linktr.ee/daral3elm1)
+* **Licence :** Libre pour usage éducatif non commercial sous **[CC BY-NC-SA 4.0](LICENSE)** (avec mention de **@invitation_edu**).
+
+</div>
+</details>
+
+<a id="indonesian"></a>
+<details>
+<summary><strong>🇮🇩 Bahasa Indonesia — Ringkasan & Unduhan Cepat</strong></summary>
+
+<div dir="ltr" align="left">
+
+**Syarah Risalah Ibnu Abi Zaid Al-Qairawani** adalah edisi digital berbahasa Arab yang telah ditata, diindeks, dan ditranskripsi dari syarah lengkap kitab dasar fikih mazhab Maliki karya **Imam Abu Muhammad Abdullah bin Abi Zaid Al-Qairawani (w. 386 H)**, yang dijelaskan oleh **Syaikh Dr. Arafat bin Hasan Al-Muhammadi** (hafizhahullah).
+
+* **Disusun & Diterbitkan oleh:** **Yayasan & Kanal Dar Al-Elm (`@invitation_edu`)**
+* **Pembaruan Versi `v1.1`:** Seluruh 47 bagian (4 jilid, 132 pelajaran) telah dibersihkan dari pengulangan otomatis hasil transkripsi (279.494 kata duplikat dihapus tanpa menghilangkan satu pun penjelasan ilmiah yang unik), dan seluruh file PDF telah dibuat ulang.
+
+| Paket | Isi | Unduhan Langsung (`v1.1`) |
+| :--- | :--- | :---: |
+| **Paket Lengkap (PDF + Word)** | Semua 4 jilid (94 file) | [⬇️ Unduh ZIP Lengkap](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_COMPLETE_PDF_DOCX.zip) |
+| **Baca & Cetak (PDF Saja)** | 47 bagian siap cetak A4 | [📥 Unduh PDF ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_PDF.zip) |
+| **Edit & Pencarian (Word Saja)** | 47 file DOCX | [📝 Unduh DOCX ZIP](https://github.com/nazim-rakan-awad/sharh-risalah-ibn-abi-zayd/releases/download/v1.1/Sharh_Risalah_Ibn_Abi_Zayd_ALL_DOCX.zip) |
+
+* **Audio Asli:** [🎧 Archive.org](https://archive.org/details/arafatbinhassan-RIsalah_Ibn_Abi_Zayd_Alqayrawaniy) · [▶️ Playlist YouTube](https://youtube.com/playlist?list=PLD3E4RMe5ISrxBMIKqEGn9RHsl8lkpYna)
+* **Kanal Resmi:** [Telegram](https://t.me/invitation_edu) · [YouTube](https://www.youtube.com/@invitation_edu) · [Linktree](https://linktr.ee/daral3elm1)
+* **Lisensi:** Gratis untuk distribusi non-komersial dan pendidikan di bawah lisensi **[CC BY-NC-SA 4.0](LICENSE)** (dengan mencantumkan sumber **@invitation_edu**).
+
+</div>
+</details>
+
 ---
 
 <div align="center">
 
-**مؤسسة وقناة دار العلم الدعوية**  
-[تيليجرام](https://t.me/invitation_edu) | [يوتيوب](https://www.youtube.com/@invitation_edu) | [بوابة الروابط الرسمية](https://linktr.ee/daral3elm1)
-
-</div>
+**مؤسسة وقناة دار العلم الدعوية — Dar Al-Elm Foundation & Channel**  
+[Telegram](https://t.me/invitation_edu) · [YouTube](https://www.youtube.com/@invitation_edu) · [Linktree](https://linktr.ee/daral3elm1)
 
 </div>
